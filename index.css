@@ -1,0 +1,63 @@
+/*@import "tailwindcss";*/
+  body{
+    background-color: aquamarine;
+    font-size: medium;
+    text-decoration: double;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    }
+    body {
+    background: linear-gradient(135deg, #d9e4ff, #f7d9ff); 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    }
+    .app {
+      background: #ffffff; 
+      width: 450px; 
+      padding: 25px 30px; 
+      border-radius: 18px;
+      box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15); 
+      animation: fadeIn 0.5s ease-in-out;
+    }
+    h1 {
+      text-align: center; 
+      margin-bottom: 20px; 
+      font-size: 28px;
+      color: #333;
+      }
+      
+      .task-form { 
+      display: flex; 
+      gap: 10px;
+      margin-bottom: 20px;
+      }
+      .task-form input { 
+        flex: 1;
+        padding: 12px; 
+        border-radius: 8px;
+        border: 2px solid #ddd; 
+        font-size: 16px; 
+        transition: 0.3s;
+        }
+        .task-form input:focus { 
+        border-color: #7d5fff; 
+        outline: none;
+        }
+        .task-form button { 
+        padding: 12px 20px; 
+        background: #7d5fff; 
+        color: white;
+        border: none; 
+        border-radius: 8px; 
+        cursor: pointer; 
+        transition: 0.3s; 
+        font-size: 16px;
+        }
+        

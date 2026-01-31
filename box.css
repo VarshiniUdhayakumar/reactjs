@@ -1,0 +1,15 @@
+.light{
+   border:2px solid red;
+   color: red;
+   padding: 20px;
+   height: 250px;
+   width: 250px;
+}
+.dark{
+    border: 2px solid red;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    height: 250px;
+    width: 250px;
+}
